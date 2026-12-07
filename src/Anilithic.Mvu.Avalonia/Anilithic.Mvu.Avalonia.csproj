@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>Anilithic.Mvu.Avalonia</RootNamespace>
+    <AssemblyName>Anilithic.Mvu.Avalonia</AssemblyName>
+    <Title>Anilithic.Mvu.Avalonia — MVU adapter for Avalonia</Title>
+    <Description>Avalonia 适配层：Dispatcher 执行上下文、MvuView、强类型属性/编辑绑定、列表按业务键同步与局部错误边界。</Description>
+    <PackageTags>avalonia;mvu;elm;mvvm;ui</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Anilithic.Mvu/Anilithic.Mvu.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Markup.Declarative" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../docs/nuget-readme.md" Pack="true" PackagePath="README.md" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+<Project>
+
+  <Import Project="../Directory.Build.props" />
+
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <Title>Anilithic.Mvu tests</Title>
+  </PropertyGroup>
+
+</Project>

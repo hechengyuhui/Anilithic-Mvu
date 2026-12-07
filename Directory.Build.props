@@ -1,0 +1,41 @@
+<Project>
+
+  <PropertyGroup>
+    <LangVersion>15.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnforceCodeStyleInBuild>false</EnforceCodeStyleInBuild>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Deterministic>true</Deterministic>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <!-- 所有 Anilithic.Mvu* 运行时库共享的 AOT / 裁剪兼容性意图。 -->
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'Anilithic.Mvu' Or '$(MSBuildProjectName)' == 'Anilithic.Mvu.Avalonia'">
+    <IsAotCompatible>true</IsAotCompatible>
+    <IsTrimmable>true</IsTrimmable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <IsPackable>true</IsPackable>
+
+    <!-- 版本与 Directory.Packages.props 中的 Avalonia 版本对齐；preview 阶段使用 -preview.N。 -->
+    <VersionPrefix>12.2.0</VersionPrefix>
+    <VersionSuffix>preview.1</VersionSuffix>
+
+    <Authors>Anilithic</Authors>
+    <Company>Anilithic</Company>
+    <Copyright>Copyright © 2026 FF9E58</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <PackageProjectUrl>https://github.com/hechengyuhui/Anilithic-Mvu</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/hechengyuhui/Anilithic-Mvu.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReleaseNotes>与 Avalonia 12.2.0 对齐的预览版本；行为、AOT 与性能验证结果见仓库 docs/。</PackageReleaseNotes>
+    <PackageOutputPath>$(MSBuildThisFileDirectory)artifacts/packages</PackageOutputPath>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>Anilithic.Mvu</RootNamespace>
+    <AssemblyName>Anilithic.Mvu</AssemblyName>
+    <Title>Anilithic.Mvu — Elm-style MVU runtime for .NET</Title>
+    <Description>与 UI 框架无关的 Elm 风格 MVU 运行时：Store、封闭消息、纯 Update、Transition、Effect 执行与容错预算。</Description>
+    <PackageTags>mvu;elm;state-management;architecture;avalonia</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../docs/nuget-readme.md" Pack="true" PackagePath="README.md" />
+  </ItemGroup>
+
+</Project>

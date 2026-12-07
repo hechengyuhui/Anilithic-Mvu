@@ -55,3 +55,7 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Local verification artifacts (MCP probe screenshots, debug logs)
+artifacts/
+agent-tools.log

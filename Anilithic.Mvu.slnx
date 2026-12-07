@@ -1,0 +1,19 @@
+<Solution>
+
+  <Folder Name="/src/">
+    <Project Path="src/Anilithic.Mvu/Anilithic.Mvu.csproj" />
+    <Project Path="src/Anilithic.Mvu.Avalonia/Anilithic.Mvu.Avalonia.csproj" />
+  </Folder>
+
+  <Folder Name="/tests/">
+    <Project Path="tests/Anilithic.Mvu.Tests/Anilithic.Mvu.Tests.csproj" />
+    <Project Path="tests/Anilithic.Mvu.Avalonia.Tests/Anilithic.Mvu.Avalonia.Tests.csproj" />
+    <Project Path="tests/Anilithic.Mvu.Perf/Anilithic.Mvu.Perf.csproj" />
+  </Folder>
+
+  <Folder Name="/samples/">
+    <Project Path="samples/Anilithic.Mvu.Sample.Desktop/Anilithic.Mvu.Sample.Desktop.csproj" />
+    <Project Path="samples/Anilithic.Mvu.ControlsDemo/Anilithic.Mvu.ControlsDemo.csproj" />
+  </Folder>
+
+</Solution>
